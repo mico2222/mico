@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="ko" data-type="place" data-page-mode="short" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>볕들 커피: 연남동에서 직접 볶는 로스터리 카페</title>
+<meta name="description" content="매주 화요일에 원두를 볶는 연남동 카페예요. 커피 네 가지와 원두 200g을 팔고, 열 명까지 앉는 단체석을 예약받아요.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="볕들 커피: 연남동 로스터리 카페">
+<meta property="og:description" content="매주 화요일에 원두를 볶는 연남동 카페. 단체석 예약을 받아요.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#efe9e0">
+<!-- <link rel="canonical" href="https://[가게 도메인]/"> : 도메인이 정해지면 넣는다 -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="place">
+<meta name="page-kind" content="place">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..600&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<!-- 한글: Pretendard (라틴 글자와 숫자는 위 글꼴, 한글은 Pretendard) -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/backgrounds/backgrounds.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<link rel="stylesheet" href="assets/icons/icon.css">
+<style>
+:root {
+  --p-bg: #efe9e0; --p-surface: #e2d9cb; --p-ink: #22261f; --p-muted: #5a5c53;
+  --p-accent: #2e5b44; --p-accent-ink: #ffffff; --p-action: #2e5b44; --p-action-ink: #ffffff;
+  --p-inv-bg: #22261f; --p-inv-surface: #2e322a; --p-inv-ink: #efe9e0; --p-inv-muted: #a19e96;
+  --p-inv-accent: #efe9e0; --p-inv-accent-ink: #22261f; --p-inv-action: #efe9e0; --p-inv-action-ink: #22261f;
+  --font-display: "Bricolage Grotesque", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  --font-text: "Figtree", "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Noto Sans KR", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.03em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script src="assets/backgrounds/backgrounds.js"></script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/picture-develops/moment.js">
+<style>
+  /* 한글은 단어 중간에서 줄이 바뀌지 않게 */
+  html[lang="ko"] body { word-break: keep-all; overflow-wrap: break-word; }
+  /* 태블릿: 사진 한 화면, 메뉴와 방문 정보 한 화면 (sections.md 4, The short page) */
+  @media (min-width: 640px) and (max-width: 1023px) {
+    #shop { --h: 2; }
+    #shop .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #shop .grid > :not(.pl-photo) { grid-column: auto; }
+    #shop .grid > .pl-photo { grid-column: 1 / -1; order: -1; }
+    #shop .pl-photo > img { aspect-ratio: auto; height: calc(var(--pl-room) - 1.25 * var(--t-h2) - var(--head-gap)); margin-bottom: calc(var(--padt) + var(--padb) + var(--bar) - var(--card-gap)); }
+    #shop .visit__cols { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+  @media (max-width: 639px) { #shop .pl-photo > img { aspect-ratio: 16 / 9; } }
+</style>
+</head>
+<body>
+<!-- type: place (로스터리 카페), short page: 사진 4장 중 쓸 만한 것이 8장 미만
+     deal: hero place (printed), nav nav-split (nav-cards에서 다시: 패널에 넣을 사진 없음), close close-word 머리줄만
+     (close-photo 대신: 짧은 페이지), footer footer-columns, rhythm space (짧은 페이지), buttons block, mark dots
+     palette clay-pine: 따뜻한 돌색 바탕과 초록 강조색이 로스터의 생두 자루와 매장 나무 바 색에 맞음
+     type bricolage (Bricolage Grotesque / Figtree, 한글 Pretendard)
+     not used: offer composition (strip), place composition (trio), type moment (name), rooms layout (row)
+     moments: picture-develops, #shop의 원두 사진 (원두를 볶는 가게라는 걸 처음 보여주는 순간) -->
+<header class="nav nav--split">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">본문으로 건너뛰기</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>볕들 커피</a>
+    <nav class="nav__links" aria-label="주 메뉴">
+      <div class="nav__item"><a class="nav__link" href="#coffee">커피</a></div>
+      <div class="nav__item"><a class="nav__link" href="#beans">원두</a></div>
+      <div class="nav__item"><a class="nav__link" href="#visit">찾아오기</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:hello@byeotdeul.example?subject=%EB%8B%A8%EC%B2%B4%EC%84%9D%20%EC%98%88%EC%95%BD">단체석 예약하기</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="메뉴 열기">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--place" data-enter aria-labelledby="hero-h">
+    <picture class="hero__bg" data-phone-fill><source media="(max-width: 639px)" srcset="assets/img/photo-m28989985-780x975.webp 780w" sizes="100vw"><img src="assets/img/photo-m28989985-2400.webp" srcset="assets/img/photo-m28989985-1200.webp 1200w, assets/img/photo-m28989985-2400.webp 2400w" sizes="100vw" width="2400" height="1714" alt="에스프레소 머신에서 작은 흰 잔으로 에스프레소가 내려지는 모습" fetchpriority="high" decoding="async" data-source="library-057" data-subject="bar" style="object-position: 62% 62%"></picture>
+    <div class="wrap"><div class="hero-text">
+      <div class="hero__text">
+        <h1 id="hero-h">연남동에서 직접 볶는 로스터리 카페</h1>
+        <p class="hero__lead">매주 화요일 아침에 원두를 볶아요. 화요일부터 일요일까지, <span data-assumed>8:30</span>부터 문을 열어요.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:hello@byeotdeul.example?subject=%EB%8B%A8%EC%B2%B4%EC%84%9D%20%EC%98%88%EC%95%BD">단체석 예약하기<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="shop" style="--hm: 2" aria-labelledby="shop-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="shop-h">커피와 원두</h2>
+        <p>매장에서 마시는 커피는 이번 주에 볶은 원두로 내려요.</p>
+      </div>
+      <div class="grid grid--top">
+        <div class="span-3" id="coffee">
+          <p class="t-label">커피</p>
+          <ul class="rows">
+            <li><span class="rows__name">아메리카노</span><span class="rows__value" data-assumed>4,800원</span></li>
+            <li><span class="rows__name">카페라테</span><span class="rows__value" data-assumed>5,300원</span></li>
+            <li><span class="rows__name">핸드드립</span><span class="rows__value" data-assumed>6,500원</span></li>
+            <li><span class="rows__name">디카페인 아메리카노</span><span class="rows__value" data-assumed>5,300원</span></li>
+          </ul>
+        </div>
+        <div class="span-3" id="beans">
+          <p class="t-label">원두 200g</p>
+          <ul class="rows">
+            <li><span class="rows__name">에티오피아 예가체프</span><span class="rows__value" data-assumed>18,500원</span></li>
+            <li><span class="rows__name">콜롬비아 우일라</span><span class="rows__value" data-assumed>16,500원</span></li>
+            <li><span class="rows__name">이번 주 블렌드</span><span class="rows__value" data-assumed>14,500원</span></li>
+            <li><span class="rows__name">디카페인 콜롬비아</span><span class="rows__value" data-assumed>17,500원</span></li>
+          </ul>
+        </div>
+        <figure class="pl-photo span-6" style="--pl-r: 1.5" data-moment="picture-develops"><img src="assets/img/photo-m147143898-1200.webp" srcset="assets/img/photo-m147143898-1200.webp 1200w" sizes="(max-width: 639px) 100vw, (max-width: 1023px) 100vw, 50vw" width="1200" height="800" alt="로스터 드럼에서 꺼낸 샘플 막대 위에 갓 볶은 원두 몇 알이 놓인 모습" loading="lazy" decoding="async" data-source="library-057" data-subject="roast" style="object-position: 45% 50%"></figure>
+      </div>
+      <div class="visit visit--cols" id="visit" data-place="visit" style="margin-top: var(--s-7)">
+        <div class="visit__cols">
+          <div class="visit__col stack-4">
+            <address class="visit__address">연남로<br>마포구 연남동</address>
+            <a class="link" href="https://www.openstreetmap.org/search?query=%EC%97%B0%EB%82%A8%EB%A1%9C%20%EC%97%B0%EB%82%A8%EB%8F%99%20%EC%84%9C%EC%9A%B8">길 찾기</a>
+          </div>
+          <div class="visit__col">
+            <dl class="hours" data-assumed><dt>화–금</dt><dd>8:30–19:00</dd><dt>토·일</dt><dd>10:00–20:00</dd><dt>월</dt><dd>쉬어요</dd></dl>
+          </div>
+          <div class="visit__col stack-4">
+            <p>단체석은 열 명까지 앉아요.</p>
+            <p class="muted">하루 전까지 메일로 예약해 주세요.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--word">
+      <div class="section-head--split">
+        <div><h2 id="close-h">단체석 예약</h2><p class="t-lead">날짜와 인원을 적어 보내 주시면 하루 안에 답장해요.</p></div>
+        <a class="btn btn--primary" href="mailto:hello@byeotdeul.example?subject=%EB%8B%A8%EC%B2%B4%EC%84%9D%20%EC%98%88%EC%95%BD">단체석 예약하기<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      </div>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-6 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="dots" aria-hidden="true"></span>볕들 커피</a>
+          <p class="footer__lede">연남동에서 원두를 볶고 커피를 내리는 카페예요.</p>
+        </div>
+        <div class="span-3 footer__col"><h3>메뉴</h3><ul><li><a href="#coffee">커피</a></li><li><a href="#beans">원두</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>방문</h3><ul><li><a href="#visit">찾아오기</a></li><li><a href="#visit">여는 시간</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 볕들 커피</span>
+        <a class="credits" href="credits.html">사진: Wikimedia Commons</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="빠른 메뉴">
+  <a class="btn btn--primary" href="mailto:hello@byeotdeul.example?subject=%EB%8B%A8%EC%B2%B4%EC%84%9D%20%EC%98%88%EC%95%BD">단체석 예약하기</a>
+</nav>
+
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
