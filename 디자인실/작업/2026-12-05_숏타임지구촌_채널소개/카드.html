@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:R;font-weight:500;src:url(../../글꼴/m-plus-rounded-1c-latin-500-normal.woff2)}
+@font-face{font-family:R;font-weight:500;src:url(../../글꼴/m-plus-rounded-1c-japanese-500-normal.woff2)}
+@font-face{font-family:R;font-weight:800;src:url(../../글꼴/m-plus-rounded-1c-latin-800-normal.woff2)}
+@font-face{font-family:R;font-weight:800;src:url(../../글꼴/m-plus-rounded-1c-japanese-800-normal.woff2)}
+:root{--bk:#0E0E0E;--y:#FFE600;--w:#fff;--r:#FF3B30;--g:#9A9A9A}
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#333;font-family:R,sans-serif}
+.card{width:1080px;height:1350px;background:var(--bk);color:var(--w);position:relative;overflow:hidden;margin-bottom:40px;padding:96px 88px}
+.brand{display:flex;align-items:center;gap:16px;font-size:34px;font-weight:800;color:var(--g);letter-spacing:.04em}
+.brand i{width:18px;height:18px;border-radius:50%;background:var(--r);box-shadow:0 0 18px var(--r)}
+.page{position:absolute;top:96px;right:88px;font-size:30px;font-weight:800;color:var(--g)}
+.paw{position:absolute;fill:var(--y)}
+.foot{position:absolute;left:88px;bottom:88px;font-size:34px;font-weight:800;color:var(--g)}
+.foot b{color:var(--y)}
+/* 1장: 표지 */
+.c1 h1{margin-top:230px;font-weight:800;line-height:1.12;letter-spacing:-.01em}
+.c1 h1 .l1{display:block;font-size:128px;color:var(--y)}
+.c1 h1 .l2{display:block;font-size:112px;margin-top:12px}
+.c1 p{margin-top:56px;font-size:46px;font-weight:500;line-height:1.5;color:#ddd}
+.c1 p em{font-style:normal;color:var(--w);font-weight:800;border-bottom:6px solid var(--y)}
+/* 2장: 목록 */
+.c2 h2{margin-top:90px;font-weight:800;line-height:1.15}
+.c2 h2 .l1{display:block;font-size:96px;color:var(--y)}
+.c2 h2 .l2{display:block;font-size:96px}
+.list{margin-top:64px;display:flex;flex-direction:column;gap:26px}
+.row{display:flex;align-items:center;gap:36px;padding:28px 40px;border-radius:32px;background:#1a1a1a;border:2px solid #262626}
+.row .n{flex:none;width:84px;height:84px;border-radius:50%;background:var(--y);color:var(--bk);font-size:44px;font-weight:800;display:grid;place-items:center}
+.row .k{font-size:58px;font-weight:800;width:330px;flex:none}
+.row .s{font-size:36px;font-weight:500;color:#cfcfcf;line-height:1.35}
+</style></head><body>
+
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="paw" viewBox="0 0 100 100"><ellipse cx="50" cy="66" rx="24" ry="20"/><ellipse cx="22" cy="40" rx="10" ry="13" transform="rotate(-20 22 40)"/><ellipse cx="40" cy="24" rx="10" ry="13"/><ellipse cx="60" cy="24" rx="10" ry="13"/><ellipse cx="78" cy="40" rx="10" ry="13" transform="rotate(20 78 40)"/></symbol>
+</defs></svg>
+
+<section class="card c1">
+  <div class="brand"><i></i>ショートタイム地球村</div>
+  <div class="page">1 / 6</div>
+  <h1><span class="l1">たった15秒で</span><span class="l2">笑って癒される</span></h1>
+  <p>猫と犬の<em>いちばんいい瞬間</em>だけ<br>ギュッと詰めてお届けします</p>
+  <svg class="paw" style="width:520px;height:520px;right:-110px;bottom:-90px;transform:rotate(-24deg)"><use href="#paw"/></svg>
+  <svg class="paw" style="width:120px;height:120px;right:440px;bottom:190px;opacity:.35;transform:rotate(-30deg)"><use href="#paw"/></svg>
+  <svg class="paw" style="width:80px;height:80px;right:600px;bottom:300px;opacity:.18;transform:rotate(-36deg)"><use href="#paw"/></svg>
+  <div class="foot">スワイプ <b>→</b></div>
+</section>
+
+<section class="card c2">
+  <div class="brand"><i></i>ショートタイム地球村</div>
+  <div class="page">2 / 6</div>
+  <h2><span class="l1">このチャンネルで</span><span class="l2">見られるもの</span></h2>
+  <div class="list">
+    <div class="row"><div class="n">1</div><div class="k">かわいい</div><div class="s">思わず声が<br>出ちゃう瞬間</div></div>
+    <div class="row"><div class="n">2</div><div class="k">おもしろい</div><div class="s">つい二度見<br>しちゃう瞬間</div></div>
+    <div class="row"><div class="n">3</div><div class="k">感動</div><div class="s">胸がじんと<br>くる瞬間</div></div>
+    <div class="row"><div class="n">4</div><div class="k">愛</div><div class="s">飼い主との<br>あったかい絆</div></div>
+  </div>
+  <svg class="paw" style="width:130px;height:130px;right:96px;top:340px;opacity:.9;transform:rotate(18deg)"><use href="#paw"/></svg>
+</section>
+</body></html>
