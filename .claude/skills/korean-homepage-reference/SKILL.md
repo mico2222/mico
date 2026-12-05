@@ -1,6 +1,6 @@
 ---
 name: korean-homepage-reference
-description: 한국어 홈페이지(회사·가게·채널 소개, 쇼핑몰, 포트폴리오, 랜딩페이지, 로고·디자인 회사, 법무법인 같은 전문직)를 기획하거나 디자인·제작·리뷰할 때 사용. 아임웹(imweb) 방식의 목적별 기획·섹션 구성과 GDWEB 디자인 어워즈 심사 기준을 참고 기준으로 삼고, frontend-design·ui-ux-pro-max·design-taste-frontend 스킬을 어떤 순서로 함께 쓸지 정한다. "홈페이지 만들어줘", "이 사이트 참고해서 만들어줘", "레퍼런스", "랜딩페이지", "사이트 디자인 봐줘", "21st.dev", "Netlify 배포", "Vercel", "배포", "반응형", "홈페이지 올려줘" 같은 요청에 쓴다.
+description: 한국어 홈페이지(회사·가게·채널 소개, 쇼핑몰, 포트폴리오, 랜딩페이지, 로고·디자인 회사, 법무법인 같은 전문직)를 기획하거나 디자인·제작·리뷰할 때 사용. 아임웹(imweb) 방식의 목적별 기획·섹션 구성과 GDWEB 디자인 어워즈 심사 기준을 참고 기준으로 삼고, frontend-design·ui-ux-pro-max·design-taste-frontend 스킬을 어떤 순서로 함께 쓸지 정한다. "홈페이지 만들어줘", "이 사이트 참고해서 만들어줘", "레퍼런스", "랜딩페이지", "사이트 디자인 봐줘", "21st.dev", "Netlify 배포", "Vercel", "배포", "반응형", "다듬어줘", "검사해줘", "홈페이지 올려줘" 같은 요청에 쓴다.
 ---
 
 # 한국어 홈페이지 디자인 참고 스킬
@@ -100,7 +100,7 @@ description: 한국어 홈페이지(회사·가게·채널 소개, 쇼핑몰, �
 2. 섹션 구성안을 표로 보여주고 확인받는다.
 3. design-taste-frontend 스킬의 방식으로 실제 페이지를 만든다.
 4. 데스크톱과 모바일(360px) 화면을 캡처해서 보여준다. 브라우저 확인에는 agent-browser 스킬을 쓸 수 있다.
-5. 3단계 체크리스트로 스스로 점검한 결과를 쉬운 말로 보고한다.
+5. impeccable `critique`·`audit`로 마감 검사를 하고 중요한 것(P0·P1)부터 고친다. 3단계 체크리스트와 함께 결과를 쉬운 말로 보고한다.
 6. 사용자가 원하면 GitHub에 저장하고 Vercel(또는 Netlify)에 올려 인터넷 주소를 만든다(아래 "인터넷에 올리기", 올리기 전에 꼭 확인받기).
 7. 아임웹으로 직접 만들고 싶어 하면, 위 섹션 구성을 아임웹 "섹션 추가" 순서로 바꿔서 단계별로 안내한다.
 
@@ -169,8 +169,11 @@ description: 한국어 홈페이지(회사·가게·채널 소개, 쇼핑몰, �
 | 1 | **ui-ux-pro-max** | 업종에 맞는 색·글꼴·섹션 패턴 후보를 뽑는다. `python3 .claude/skills/ui-ux-pro-max/scripts/search.py "<업종> <분위기>" --design-system -p "<이름>"` |
 | 2 | **frontend-design** | 1번 후보를 그대로 쓰지 않고, 이 고객만의 방향을 정한다. 색 4~6개(hex), 글꼴과 역할, 레이아웃 스케치, 원칙을 짧은 계획으로 쓰고, "다른 비슷한 사이트에도 똑같이 나올 계획인가?"를 스스로 검토해 바꾼다. |
 | 3 | **design-taste-frontend** | 실제 페이지를 만들고 자동 검사(gate)로 마무리한다. |
+| 4 | **impeccable** (마감) | 다 만든 페이지를 디자인 감독처럼 검사하고 다듬는다. `critique`(쓰기 편한지 점수와 고칠 순서), `audit`(접근성·속도·반응형 P0~P3), 그리고 부분 수정 명령(`polish`, `typeset`, `layout`, `bolder`, `quieter`, `colorize`, `animate`). 예: "impeccable로 가격표 더 눈에 띄게". |
 
-- 규칙이 부딪히면: 사용자의 말 > 이 스킬의 한국 기본값(한글 글꼴, 줄바꿈) > design-taste-frontend의 규칙 > frontend-design의 계획 > ui-ux-pro-max의 추천.
+- 규칙이 부딪히면: 사용자의 말 > 이 스킬의 한국 기본값(한글 글꼴, 줄바꿈, 빠른 연락 메뉴) > design-taste-frontend의 규칙 > impeccable의 지적 > frontend-design의 계획 > ui-ux-pro-max의 추천.
+- impeccable은 "고칠 것 목록"을 주는 도구다. 지적을 반영한 뒤에는 design-taste-frontend의 gate를 다시 통과시킨다. impeccable이 만들자고 하는 PRODUCT.md·DESIGN.md는 큰 사이트에서만 만들고("글 세 장"과 내용이 같으면 그 글을 그대로 옮긴다), 한 장짜리 페이지에서는 만들지 않는다.
+- 이미 있는 페이지를 "더 좋게" 해 달라는 요청은 1~3번을 다시 하지 않고 4번부터 시작한다.
 - 1번 결과는 참고용이다. 흔한 조합(예: 법률은 남색+금색)을 그대로 받지 말고 2번에서 고객에게 맞게 바꾼다.
 - design-taste-frontend의 글꼴 목록에는 한글이 없다. 라틴 글꼴 뒤에 한글 글꼴(Pretendard 등)을 이어서 쓴다. 클로드 아티팩트로 올릴 때는 `cdn.jsdelivr.net/npm/pretendard@1.3.9/...` 주소를 쓴다(`/gh/` 주소는 막힌다).
 
