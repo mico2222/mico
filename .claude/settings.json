@@ -1,0 +1,14 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "c=$(ls /opt/pw-browsers/chromium-*/chrome-linux64/chrome 2>/dev/null | head -1); if [ -n \"$c\" ] && [ -n \"$CLAUDE_ENV_FILE\" ]; then echo \"export AGENT_BROWSER_EXECUTABLE_PATH=$c\" >> \"$CLAUDE_ENV_FILE\"; fi; exit 0"
+          }
+        ]
+      }
+    ]
+  }
+}
