@@ -1,0 +1,5 @@
+{
+  "env": {
+    "AGENT_BROWSER_EXECUTABLE_PATH": "/opt/pw-browsers/chromium-1243/chrome-linux64/chrome"
+  }
+}
